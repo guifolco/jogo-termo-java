@@ -76,6 +76,6 @@ O foco principal deste projeto foi a criação de uma **arquitetura de software 
 
 ## ✒️ Autor
 
-Desenvolvido por **[Seu Nome Completo]**
+Desenvolvido por **Guilherme Folco Lima**
 
 [<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/guilherme-folco-lima-a5a451243/)
